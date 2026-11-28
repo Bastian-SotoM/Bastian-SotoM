@@ -29,7 +29,7 @@ Actualmente enfoco mi aprendizaje en arquitecturas Cloud, procesamiento distribu
 
 **Explorando / Aprendiendo:**
 ![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apache-spark&logoColor=white)
-![Azure](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Azure](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=azure&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 ---
